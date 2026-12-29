@@ -1,51 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - SouL Developers</title>
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 40px; color: #333; }
-        max-width { max-width: 800px; margin: auto; }
-        h1 { color: #111; }
-        h2 { color: #2c3e50; margin-top: 30px; }
-        .footer { margin-top: 50px; font-size: 0.8em; color: #7f8c8d; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SouL Developers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080A0F;
+      --surface: #11151E;
+      --border: #252C3B;
+      --text: #F3F6FC;
+      --muted: #98A2B8;
+      --accent: #14B8A6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(800px circle at 10% -5%, rgba(20, 184, 166, 0.14), transparent 55%),
+        radial-gradient(700px circle at 95% 10%, rgba(139, 92, 246, 0.12), transparent 50%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    a { color: #5EEAD4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .header-card {
+      border-radius: 26px; border: 1px solid var(--border);
+      background: var(--surface); padding: 32px 30px;
+    }
+    .badge {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: rgba(20, 184, 166, 0.14); border: 1px solid rgba(20, 184, 166, 0.35);
+      color: #5EEAD4; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.9rem, 3.6vw, 2.5rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .meta { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); }
+    .header-card p.lead { color: var(--muted); font-size: 0.96rem; margin-top: 12px; }
+    .card {
+      border-radius: 20px; border: 1px solid var(--border);
+      background: var(--surface); padding: 24px 26px;
+    }
+    .card h2 { font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+    .num {
+      width: 26px; height: 26px; border-radius: 999px;
+      background: rgba(20, 184, 166, 0.15); color: #5EEAD4;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 700; flex-shrink: 0;
+    }
+    .card p, .card li { color: var(--muted); font-size: 0.92rem; }
+    .card p + p { margin-top: 10px; }
+    .card ul { margin: 10px 0 0 20px; display: flex; flex-direction: column; gap: 6px; }
+    strong { color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 18px; margin-top: 8px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      color: var(--muted); font-size: 0.8rem;
+    }
+  </style>
 </head>
 <body>
-    <div class="max-width">
-        <h1>Privacy Policy</h1>
-        <p><strong>Last updated: June 2026</strong></p>
-        
-        <p>This privacy policy governs your use of the software applications created by SouL Developers for mobile devices that were created for the Google Play Store.</p>
-
-        <h2>1. Information We Collect</h2>
-        <p><strong>Personal Information:</strong> Our applications do not explicitly collect, store, or share any personally identifiable information (such as your name, address, email, or phone number) unless explicitly stated within a specific app's interface with your consent.</p>
-        <p><strong>Non-Personal/Technical Information:</strong> We may utilize third-party services (like Google Play Services or AdMob) that may collect information used to identify you, optimize app performance, or serve advertisements. This data is handled entirely by those third parties according to their respective privacy policies.</p>
-
-        <h2>2. Third-Party Services</h2>
-        <p>Our apps may use third-party services that declare their own Privacy Policies. Below are links to the privacy policies of common providers we may use:</p>
-        <ul>
-            <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
-            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob (Google)</a></li>
-            <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Analytics</a></li>
-        </ul>
-
-        <h2>3. Children’s Privacy</h2>
-        <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.</p>
-
-        <h2>4. Security</h2>
-        <p>We value your trust in providing us your personal information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable.</p>
-
-        <h2>5. Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-
-        <h2>6. Contact Us</h2>
-        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <strong>developer.vishal24722@gmail.com</strong></p>
-
-        <div class="footer">
-            <p>© 2026 SouL Developers. All rights reserved.</p>
-        </div>
+  <div class="shell">
+    <div class="header-card">
+      <span class="badge">SouL Developers • Legal</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last updated: June 2026</div>
+      <p class="lead">This privacy policy governs your use of the software applications created by SouL Developers for mobile devices on the Google Play Store.</p>
     </div>
+
+    <div class="card">
+      <h2><span class="num">1</span> Information We Collect</h2>
+      <p><strong>Personal Information:</strong> Our applications do not explicitly collect, store, or share any personally identifiable information (such as your name, address, email, or phone number) unless explicitly stated within a specific app's interface with your consent.</p>
+      <p><strong>Non-Personal/Technical Information:</strong> We may utilize third-party services (like Google Play Services or AdMob) that may collect information used to identify you, optimize app performance, or serve advertisements. This data is handled entirely by those third parties according to their respective privacy policies.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">2</span> Third-Party Services</h2>
+      <p>Our apps may use third-party services that declare their own Privacy Policies. Below are links to the privacy policies of common providers we may use:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob (Google)</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Analytics</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">3</span> Children’s Privacy</h2>
+      <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">4</span> Security</h2>
+      <p>We value your trust in providing us your personal information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">5</span> Changes to This Privacy Policy</h2>
+      <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">6</span> Contact Us</h2>
+      <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <a href="mailto:developer.vishal24722@gmail.com"><strong>developer.vishal24722@gmail.com</strong></a></p>
+    </div>
+
+    <footer>
+      <span>© 2026 SouL Developers. All rights reserved.</span>
+      <div style="display:flex;gap:16px;">
+        <a href="./support.html">Support</a>
+        <a href="https://developervishal24722.github.io/">SouL Developers Hub</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
